@@ -1,0 +1,1 @@
+[Proposed MapConfig JSON](mapconfig)
