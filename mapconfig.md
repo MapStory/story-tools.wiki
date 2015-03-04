@@ -1,4 +1,4 @@
-# Top Level Map Config
+# Top Level Map Config (Proposed)
 
 ```javascript
 {
